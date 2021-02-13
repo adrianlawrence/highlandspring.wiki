@@ -44,17 +44,17 @@ SoundCloud - a music sharing and discussion community.
 
 Podcastics - another fun named site.
 
-Castbox - a good site.
+[Castbox](https://castbox.fm/channel/Reporting-Accounts---news-and-updates-id3767705?country=gb) - a good site.
 
-Castro - a well known app in the podcast niche.
+[Castro](https://castro.fm/podcast/75f55768-a567-42de-ab18-033364c3277b) - a well known app in the podcast niche.
 
-PodBay - a great list of podcasts.
+[podbay](https://podbay.fm/p/reporting-accounts-news-and-updates) - a great list of podcasts.
 
 Bullhorn - a good place.
 
 [Blubrry](https://blubrry.com/reportingaccounts/) - a very strong site.
 
-Acast - gives us a mini website
+[Acast](https://play.acast.com/s/reporting-accounts-news-and-updates) - gives us a mini website
 
 Our blog has a few [Podcast posts](https://www.reportingaccounts.com/podcasting-press-release/)
 
