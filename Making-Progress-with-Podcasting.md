@@ -6,7 +6,7 @@ Here is our list so far, in no particular order
 
 Anchor FM - A podcast host.
 
-Apple Podcasts - the mighty Apple their podcasts were formerly on itunes now they have their own website.
+[Apple podcasts](https://podcasts.apple.com/us/podcast/reporting-accounts-news-and-updates/id1549023440) - the mighty Apple their podcasts were formerly on itunes now they have their own website.
 
 Breaker - a great site.
 
