@@ -12,7 +12,7 @@ Breaker - a great site.
 
 Castbox - works closely with Apple.
 
-Google Podcasts - Google has some catching up to do, but they have the deep pockets.
+[Google podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hbmNob3IuZm0vcy80N2U2ZjlmMC9wb2RjYXN0L3Jzcw) - Google has some catching up to do, but they have the deep pockets.
 
 Pocketcasts - not much here at the moment - but we are working on it.
 
